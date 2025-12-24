@@ -1,0 +1,75 @@
+# VoiceClean .gitignore
+
+# Build outputs
+Build/
+build/
+Release/
+Debug/
+*.app
+*.dmg
+*.pkg
+
+# Xcode
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+coverage/
+*.gcda
+*.gcno
+
+# Local environment
+.env
+.env.local
+*.local
+
+# Secrets
+*.pem
+*.p12
+*.mobileprovision
+
+# Backup files
+*~
+\#*\#
+*.bak
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# CocoaPods
+Pods/
+
+# macOS
+*.app
+.DS_Store
